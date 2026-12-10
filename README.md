@@ -17,4 +17,4 @@ Application mobile de suivi d'abonnements et de dépenses récurrentes en local,
 
 ## Donner un retour
 - Signaler un bug ou proposer une amélioration : ouvrez une **Issue** dans ce dépôt.
-- Contact direct : [votre-email@exemple.com]
+- Contact direct : robinnet44@gmail.com
